@@ -5,3 +5,4 @@
 > if you are using 1.19 or higher, we recommend your transition to ViaPreNetty as ProtocolSupport is not compatible with 1.19 or higher.
 
 a Compatibility shim for Running ViaVersion Plugins Alongside ProtocolSupport.
+
